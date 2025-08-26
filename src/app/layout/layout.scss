@@ -1,0 +1,103 @@
+.sidenav-container {
+    height: 100vh;
+}
+
+
+mat-nav-list a {
+    color: white;
+}
+
+mat-nav-list a.active-link {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background-color: #22808d;
+    color: white;
+    z-index: 1000;
+}
+
+.app-title {
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+.spacer {
+    flex: 1 1 auto;
+}
+
+.content {
+    padding: 80px 20px 20px 20px; // leave space for fixed header
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    background-color: #f5f5f5;
+    color: #333;
+    text-align: center;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sidenav-container {
+    height: 100vh;
+}
+
+.content {
+    height: 80vh;
+
+}
+
+.sidenav {
+    width: 200px;
+    background-color: #22808d;
+    color: white;
+    margin-top: 64px;
+    border-radius: 0 !important;
+}
+
+mat-nav-list a {
+    color: white;
+}
+
+mat-nav-list a.active-link {
+    background-color: #227a86;
+    border-radius: 4px;
+}
+
+
+.sidenav-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sidenav_icon {
+    font-size: 20px;
+    vertical-align: middle;
+    color: #fff;
+    margin-right: 12px;
+
+}
+
+.sidenav_text {
+    color: #fff;
+    line-height: 1;
+}
+
+.footer_text {
+    color: #333;
+    font-size: 14px;
+}

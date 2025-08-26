@@ -1,0 +1,94 @@
+<!-- <div class="login-container">
+    <div class="left_img_field">
+        <img src="images/img1.png" alt="" class="leftside_img">
+    </div>
+    <div class="right_form_field">
+        <h2 class="mainheading">Login</h2>
+        <form (ngSubmit)="login()" class="from_cls">
+            <input type="text" [(ngModel)]="username" name="username" placeholder="Enter username" class="input_cls"
+                required>
+            <br>
+            <input type="password" [(ngModel)]="password" name="password" placeholder="Enter password" class="input_cls"
+                required>
+            <br>
+            <button matFab extended>
+                <mat-icon>sign-in</mat-icon>
+                Login
+            </button>
+            <br>
+            <a class="login_links">Forgot password?</a>
+        </form>
+    </div>
+
+</div> -->
+
+
+<!-- <div class="login-container">
+    <div class="left_img_field">
+      <img src="images/img1.png" alt="" class="leftside_img">
+    </div>
+    <div class="right_form_field">
+      <h2 class="mainheading">Login</h2>
+      <form (ngSubmit)="login()" class="form_cls">
+        <input type="text" [(ngModel)]="username" name="username" placeholder="Enter username" class="input_cls" required><br>
+        <input type="password" [(ngModel)]="password" name="password" placeholder="Enter password" class="input_cls" required><br>
+        <button mat-fab extended>
+          <mat-icon>sign-in</mat-icon> Login
+        </button><br>
+        <a class="login_links">Forgot password?</a>
+      </form>
+    </div>
+  </div> -->
+  
+
+  <div class="login-page">
+    <div class="login-container">
+      <!-- Left: image -->
+      <div class="left-img">
+        <img src="images/img1.png" alt="Welcome" />
+      </div>
+  
+      <!-- Right: form -->
+      <div class="right-form">
+        <h2 class="heading">Jyom E-Att</h2>
+        <h2 class="sub_heading">Login</h2>
+
+        <form (ngSubmit)="login()" #f="ngForm" class="form">
+          <label class="label" for="username">Username</label>
+          <input
+            id="username"
+            type="text"
+            [(ngModel)]="username"
+            name="username"
+            placeholder="Enter username"
+            required
+            class="input"
+          />
+  
+          <label class="label" for="password">Password</label>
+          <input
+            id="password"
+            type="password"
+            [(ngModel)]="password"
+            name="password"
+            placeholder="Enter password"
+            required
+            class="input"
+          />
+  
+          <button type="submit" mat-raised-button color="primary" class="btn login_btn" [disabled]="f.invalid">
+            <mat-icon class="btn-icon">login</mat-icon>
+            Login
+          </button>
+
+          <div class="bottom_linksdiv">
+            <a class="forgot" href="#">Forgot password?</a>
+            <a class="registernow" href="#">Register Now?</a>
+
+          </div>
+  
+        </form>
+      </div>
+    </div>
+  </div>
+  

@@ -1,0 +1,23 @@
+<div class="dialog-container">
+    <div class="close-icon">
+        <mat-icon (click)="onCancel()">close</mat-icon>
+    </div>
+    <div class="dialog-icon">
+        <mat-icon>error_outline</mat-icon>
+    </div>
+
+    <h2 class="dialog-title">{{ data.title }}</h2>
+
+    <mat-dialog-content class="dialog-message">
+        <p>{{ data.message }}</p>
+    </mat-dialog-content>
+
+    <mat-dialog-actions align="center" class="dialog-actions">
+        <button mat-stroked-button class="btn-cancel" (click)="onCancel()">
+            {{ data.cancelText || 'Cancel' }}
+        </button>
+        <button mat-flat-button class="btn-confirm" (click)="onConfirm()">
+            {{ data.confirmText || 'Confirm' }}
+        </button>
+    </mat-dialog-actions>
+</div>

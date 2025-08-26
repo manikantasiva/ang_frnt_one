@@ -1,0 +1,63 @@
+<mat-sidenav-container class="sidenav-container">
+    <!-- Sidebar -->
+    <mat-sidenav #drawer class="sidenav" mode="over">
+        <mat-nav-list>
+            <a mat-list-item routerLink="/app/dashboard" routerLinkActive="active-link" class="sidenav-link">
+                <mat-icon class="sidenav_icon">home</mat-icon>
+                <span class="sidenav_text">Home</span>
+            </a>
+
+            <a mat-list-item routerLink="/app/users" routerLinkActive="active-link" class="sidenav-link">
+                <mat-icon class="sidenav_icon">info</mat-icon>
+                <span class="sidenav_text">About Us</span>
+            </a>
+
+            <a mat-list-item routerLink="/app/profile" routerLinkActive="active-link" class="sidenav-link">
+                <mat-icon class="sidenav_icon">person</mat-icon>
+                <span class="sidenav_text">Profile</span>
+            </a>
+
+            <a mat-list-item routerLink="/app/contact" routerLinkActive="active-link" class="sidenav-link"
+                style="display:flex; align-items:center; gap:8px;">
+                <mat-icon class="sidenav_icon">call</mat-icon>
+                <span class="sidenav_text">Contact Us</span>
+            </a>
+
+            <a mat-list-item (click)="logoutConfirm()" class="sidenav-link"
+                style="display:flex; align-items:center; gap:8px;">
+                <mat-icon class="sidenav_icon">logout</mat-icon>
+                <span class="sidenav_text">Logout?</span>
+            </a>
+
+
+        </mat-nav-list>
+    </mat-sidenav>
+
+
+    <!-- Main content -->
+    <mat-sidenav-content>
+        <mat-toolbar color="primary" class="header" fixedInViewport>
+            <button mat-icon-button (click)="drawer.toggle()">
+                <mat-icon class="icon_main">menu</mat-icon>
+            </button>
+            <span class="app-title">My App</span>
+            <span class="spacer"></span>
+            <button mat-icon-button>
+                <mat-icon class="icon_main">favorite</mat-icon>
+            </button>
+            <button mat-icon-button>
+                <mat-icon class="icon_main">share</mat-icon>
+            </button>
+        </mat-toolbar>
+
+        <!-- Page content -->
+        <div class="content">
+            <router-outlet></router-outlet>
+        </div>
+
+        <!-- Footer -->
+        <mat-toolbar class="footer">
+            <span class="footer_text">© 2025 My App</span>
+        </mat-toolbar>
+    </mat-sidenav-content>
+</mat-sidenav-container>
